@@ -10,7 +10,7 @@ and note templates -- tailored to your domain and backed by 249 research claims.
 
 No templates. No configuration. Just conversation.
 
-**v0.8.0** · OpenChamber Extension & OpenCode V2 Plugin · MIT
+**v0.9.0** · OpenChamber Extension & OpenCode V2 Plugin · MIT
 
 ---
 
